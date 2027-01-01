@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: depFrontend
+spec:
+  replicas: 1
+  selector:
+    matchLabel:
+      app:
+  template:
+    metadata:
+      labels:
+        app: shop-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: jyotimanab/shop-frontend:v1
+          ports:
+            -containerPort: 80
