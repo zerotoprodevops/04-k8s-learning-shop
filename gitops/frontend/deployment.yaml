@@ -7,7 +7,7 @@ spec:
   replicas: 1
   selector:
     matchLabel:
-      app:
+      app: shop-frontend
   template:
     metadata:
       labels:
@@ -17,4 +17,4 @@ spec:
         - name: frontend
           image: jyotimanab/shop-frontend:v1
           ports:
-            -containerPort: 80
+            - containerPort: 80
